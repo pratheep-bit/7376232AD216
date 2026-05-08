@@ -62,9 +62,9 @@ def Log(stack, level, package, msg):
             data =resp.json()
             return data.get("logID")
         else : 
-            print("Logs API Response:")
-            print("Status Code:", resp.status_code)
-            print("Response Data:", resp.text)
+            print("Logs API response:")
+            print("Status code :",resp.status_code)
+            print ("Response data:",resp.text)
             return None
     except requests.exceptions.Timeout :
         print("[logger] request timed out")
